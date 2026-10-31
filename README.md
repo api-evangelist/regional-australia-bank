@@ -1,4 +1,4 @@
-# Regional Australia Bank (regional-australia-bank)
+# Regional Australia Bank
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,58 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Regional Australia Bank is a customer-owned (mutual) authorised deposit-taking institution (ADI) headquartered in Armidale and Port Macquarie, New South Wales. Founded in 1969 as New England Staff Credit Union at the University of New England, it grew through successive credit-union mergers into Community Mutual Group and rebranded as Regional Australia Bank in 2016; it is currently completing a merger with Summerland Bank. As a mutual, its customers are its owners, and it serves more than 100,000 members across regional NSW. As an active ADI it is a designated data holder under Australia's Consumer Data Right (CDR / Open Banking).
+Regional Australia Bank is a customer-owned (mutual) authorised deposit-taking institution (ADI) headquartered in Armidale and Port Macquarie, New South Wales. Founded in 1969 as New England Staff Credit Union at the University of New England, it grew through successive credit-union mergers into Community Mutual Group and rebranded as Regional Australia Bank in 2016; it is currently completing a merger with Summerland Bank. As a mutual, its customers are its owners, and it serves more than 100,000 members across regional NSW from roughly 39 locations. As an active ADI it is a designated data holder under Australia's Consumer Data Right (CDR / Open Banking), exposing a public, unauthenticated Product Reference Data (PRD) API conforming to the Data Standards Body (DSB) Consumer Data Standards, alongside the accredited-data-recipient consumer data sharing surface secured under the CDR OAuth2/OIDC model.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/regional-australia-bank/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/regional-australia-bank/refs/heads/main/apis.yml)
+**Areas:** Finance · Banks · Open Banking · CDR · Consumer Banking · Australia · Customer Owned · Product Reference Data · Mutual Bank
 
-## Tags
+## Regional Australia Bank on APIs.io
 
-- Financial
-- Banks
-- Open Banking
-- CDR
-- Consumer Banking
-- Australia
-- Customer-Owned
-- Product Reference Data
-- Mutual Bank
+Everything profiled for Regional Australia Bank is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/regional-australia-bank/](https://apis.io/providers/regional-australia-bank/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (7)
 
-- **Created:** 2026-07-20
-- **Modified:** 2026-07-20
+- [Regional Australia Bank Banking Account Balances API](https://apis.io/apis/regional-australia-bank/regional-australia-bank-banking-account-balances-api/) — Banking Account Balance endpoints
+- [Regional Australia Bank Banking Account Direct Debits API](https://apis.io/apis/regional-australia-bank/regional-australia-bank-banking-account-direct-debits-api/) — Banking Account Direct Debit endpoints
+- [Regional Australia Bank Banking Account Scheduled Payments API](https://apis.io/apis/regional-australia-bank/regional-australia-bank-banking-account-scheduled-payments-api/) — Banking Account Scheduled Payment endpoints
+- [Regional Australia Bank Banking Account Transactions API](https://apis.io/apis/regional-australia-bank/regional-australia-bank-banking-account-transactions-api/) — Banking Account Transaction endpoints
+- [Regional Australia Bank Banking Accounts API](https://apis.io/apis/regional-australia-bank/regional-australia-bank-banking-accounts-api/) — Banking Account endpoints
+- [Regional Australia Bank Banking Payees API](https://apis.io/apis/regional-australia-bank/regional-australia-bank-banking-payees-api/) — Banking Payee endpoints
+- [Regional Australia Bank Banking Products API](https://apis.io/apis/regional-australia-bank/regional-australia-bank-banking-products-api/) — Banking Product endpoints
 
-## APIs
+### Published properties
 
-### Regional Australia Bank CDR Product Reference Data API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Public, unauthenticated Consumer Data Right (CDR) Product Reference Data (PRD) API. Serves Regional Australia Bank's openly available banking product catalogue (Get Products and Get Product Detail) at the CDS base path `/cds-au/v1/banking/products`, conforming to the DSB Consumer Data Standards. Confirmed live (HTTP 200, `x-v: 3`) returning a `data.products` array of 25 products; no authentication or CDR accreditation is required for this product-reference surface.
+#### MCP servers (1)
 
-- **Human URL:** [https://www.regionalaustraliabank.com.au/help-and-support/data-sharing](https://www.regionalaustraliabank.com.au/help-and-support/data-sharing)
-- **Base URL:** `https://public-data.cdr.regaustbank.io/cds-au/v1/banking/products`
+Model Context Protocol servers that expose the API to agents.
 
-#### Tags
+- [regional-australia-bank-products](https://apis.io/servers/regional-australia-bank/regional-australia-bank-products/)
 
-- CDR
-- Open Banking
-- Product Reference Data
-- Banking Products
-- Public
+#### Collections (7)
 
-#### Properties
+Postman and Open Collection request collections.
 
-- [Documentation](https://www.regionalaustraliabank.com.au/help-and-support/data-sharing)
-- [API Reference](https://consumerdatastandardsaustralia.github.io/standards/#banking-apis)
-- [OpenAPI](openapi/regional-australia-bank-cds-banking-products-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [CDR Banking Banking Account Balances API](https://apis.io/collections/regional-australia-bank/open-regional-australia-bank-banking-account-balances-api/)
+- [CDR Banking Banking Account Balances Banking Account Direct Debits API](https://apis.io/collections/regional-australia-bank/open-regional-australia-bank-banking-account-direct-debits-api/)
+- [CDR Banking Banking Account Balances Banking Account Scheduled Payments API](https://apis.io/collections/regional-australia-bank/open-regional-australia-bank-banking-account-scheduled-payments-api/)
+- [CDR Banking Banking Account Balances Banking Account Transactions API](https://apis.io/collections/regional-australia-bank/open-regional-australia-bank-banking-account-transactions-api/)
+- [CDR Banking Banking Account Balances Banking Accounts API](https://apis.io/collections/regional-australia-bank/open-regional-australia-bank-banking-accounts-api/)
+- [CDR Banking Banking Account Balances Banking Payees API](https://apis.io/collections/regional-australia-bank/open-regional-australia-bank-banking-payees-api/)
+- [CDR Banking Banking Account Balances Banking Products API](https://apis.io/collections/regional-australia-bank/open-regional-australia-bank-banking-products-api/)
 
-## Common Properties
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Regional Australia Bank Cds Banking Products Overlay](https://apis.io/overlays/regional-australia-bank/regional-australia-bank-cds-banking-products-overlay/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Regional Australia Bank Authentication](https://apis.io/security/regional-australia-bank/regional-australia-bank-authentication/)
+- [Regional Australia Bank Domain Security](https://apis.io/security/regional-australia-bank/regional-australia-bank-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Regional Australia Bank Scopes](https://apis.io/scopes/regional-australia-bank/regional-australia-bank-scopes/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.regionalaustraliabank.com.au/)
 - [Documentation](https://www.regionalaustraliabank.com.au/help-and-support/data-sharing)
+- [Getting started](https://www.regionalaustraliabank.com.au/help-and-support/tools-and-resources/what-is-the-consumer-data-right)
+- [API reference](https://consumerdatastandardsaustralia.github.io/standards/#banking-apis)
 - [Support](https://www.regionalaustraliabank.com.au/help-and-support)
-- [LinkedIn](https://www.linkedin.com/company/regional-australia-bank)
+- [Blog](https://www.regionalaustraliabank.com.au/the-inside-story)
+- [Terms of service](https://www.regionalaustraliabank.com.au/about-us/corporate-documents/policies-and-guides)
+- [Privacy policy](https://www.regionalaustraliabank.com.au/about-us/corporate-documents/policies-and-guides)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 40.2** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 44.7 |
+| Contract governance | 4.5 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 58.9 |
+| Access clarity | 27.6 |
+
+**Agent readiness 23.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 44.1** — Banking & Open Finance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/regional-australia-bank/](https://apis.io/providers/regional-australia-bank/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Regional Australia Bank: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/regional-australia-bank/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
