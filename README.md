@@ -92,6 +92,36 @@ Model Context Protocol servers that expose the API to agents.
 
 - [regional-australia-bank-products](https://apis.io/servers/regional-australia-bank/regional-australia-bank-products/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Regional Australia Bank Agentic Access](https://apis.io/agentic-access/regional-australia-bank/regional-australia-bank-agentic-access/)
+
+#### JSON Schema (13)
+
+The data models the API reads and writes.
+
+- [ResponseBankingAccountByIdV5](https://apis.io/schemas/regional-australia-bank/regional-australia-bank-response-banking-account-by-id-v5/)
+- [ResponseBankingAccountListV3](https://apis.io/schemas/regional-australia-bank/regional-australia-bank-response-banking-account-list-v3/)
+- [ResponseBankingAccountsBalanceById](https://apis.io/schemas/regional-australia-bank/regional-australia-bank-response-banking-accounts-balance-by-id/)
+- [ResponseBankingAccountsBalanceList](https://apis.io/schemas/regional-australia-bank/regional-australia-bank-response-banking-accounts-balance-list/)
+- [ResponseBankingDirectDebitAuthorisationList](https://apis.io/schemas/regional-australia-bank/regional-australia-bank-response-banking-direct-debit-authorisation-list/)
+- [ResponseBankingInstalmentPlanList](https://apis.io/schemas/regional-australia-bank/regional-australia-bank-response-banking-instalment-plan-list/)
+- [ResponseBankingPayeeByIdV2](https://apis.io/schemas/regional-australia-bank/regional-australia-bank-response-banking-payee-by-id-v2/)
+- [ResponseBankingPayeeListV2](https://apis.io/schemas/regional-australia-bank/regional-australia-bank-response-banking-payee-list-v2/)
+- [ResponseBankingProductByIdV7](https://apis.io/schemas/regional-australia-bank/regional-australia-bank-response-banking-product-by-id-v7/)
+- [ResponseBankingProductListV4](https://apis.io/schemas/regional-australia-bank/regional-australia-bank-response-banking-product-list-v4/)
+- [ResponseBankingScheduledPaymentsListV2](https://apis.io/schemas/regional-australia-bank/regional-australia-bank-response-banking-scheduled-payments-list-v2/)
+- [ResponseBankingTransactionByIdV3](https://apis.io/schemas/regional-australia-bank/regional-australia-bank-response-banking-transaction-by-id-v3/)
+- [ResponseBankingTransactionListV2](https://apis.io/schemas/regional-australia-bank/regional-australia-bank-response-banking-transaction-list-v2/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Regional Australia Bank Context](https://apis.io/jsonld/regional-australia-bank/regional-australia-bank-context/)
+
 #### Collections (7)
 
 Postman and Open Collection request collections.
@@ -109,6 +139,12 @@ Postman and Open Collection request collections.
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Regional Australia Bank Cds Banking Products Overlay](https://apis.io/overlays/regional-australia-bank/regional-australia-bank-cds-banking-products-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Regional Australia Bank API Rules](https://apis.io/rules/regional-australia-bank/regional-australia-bank-rules/)
 
 #### Security (2)
 
@@ -138,27 +174,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 44.7 |
-| Contract governance | 4.5 |
-| Operational transparency | 7.9 |
+| Contract quality | 48.7 |
+| Contract governance | 18.2 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 27.6 |
+| Access clarity | 34.8 |
 
-**Agent readiness 23.8** — agent-aware
+**Agent readiness 26.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
@@ -167,15 +203,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 44.1** — Banking & Open Finance
+**Regulatory alignment 39.4** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/regional-australia-bank/](https://apis.io/providers/regional-australia-bank/).
 
